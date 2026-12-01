@@ -4371,7 +4371,7 @@ function PsuComparisonTables(){
   return S.jsx("section",{className:"engagement-comparison",style:{background:"#fff",borderTop:"1px solid var(--line)",paddingBlock:"70px"},children:S.jsxs("div",{className:"shell",children:[
     S.jsxs("div",{className:"business-section-heading",style:{marginBottom:"36px"},children:[
       S.jsxs("div",{children:[S.jsx("p",{className:"eyebrow",children:"CRPS LINEUP MATRIX"}),S.jsx("h2",{children:"CRPS 전원 모듈 5종 사양 비교 (전력순)"})]}),
-      S.jsx("p",{children:"1,300W(Platinum)부터 3,600W(Titanium)까지 전 모델이 185×73.5×40mm 표준 규격, PMBus 1.2/SMBus 2.0, 7중 보호회로 및 250,000시간 MTBF를 공통 지원합니다."})
+      S.jsx("p",{children:"플래티넘·타이타늄 등급의 전 CRPS 모델이 185×73.5×40mm 표준 규격, PMBus 1.2/SMBus 2.0, 7중 보호회로 및 250,000시간 MTBF를 공통 지원합니다."})
     ]}),
     S.jsx("div",{className:"engagement-table-scroll",style:{marginBottom:"64px"},children:S.jsxs("table",{className:"cooling-compare-table",style:{minWidth:"940px"},children:[
       S.jsx("thead",{children:S.jsxs("tr",{children:[
@@ -4434,19 +4434,19 @@ function PsuCatalogPage({t:i}){
   const[f,sf]=Ee.useState("all");
   const showCrps=f==="all"||f==="crps",showBkp=f==="all"||f==="backplane";
   return S.jsxs(S.Fragment,{children:[
-    S.jsx(Ql,{eyebrow:"ENTERPRISE SERVER POWER SUPPLY",title:"고밀도 AI 서버를 위한 CRPS 및 전력 백플레인.",body:"1,300W 플래티넘부터 3,600W 타이타늄까지 전력 효율과 리던던트 안정성을 극대화한 Great Wall 서버용 CRPS 전원 모듈과 1+1 핫스왑 백플레인 라인업입니다.",className:"server-detail-heading"}),
+    S.jsx(Ql,{eyebrow:"ENTERPRISE SERVER POWER SUPPLY",title:"고밀도 AI 서버를 위한 CRPS 및 전력 백플레인.",body:"플래티넘·타이타늄 고효율 등급과 리던던트 안정성을 극대화한 Great Wall 서버용 CRPS 전원 모듈 및 1+1 핫스왑 백플레인 라인업입니다.",className:"server-detail-heading"}),
     S.jsx("div",{className:"psu-filter-bar",role:"region","aria-label":"전력공급장치 분류 필터",children:S.jsxs("div",{className:"shell psu-filter-inner",children:[
       S.jsxs("div",{className:"psu-filter-pills",role:"group","aria-label":"제품 분류 선택",children:[
         S.jsx("button",{type:"button",className:`psu-filter-pill${f==="all"?" is-active":""}`,onClick:()=>sf("all"),children:"전체 보기 (7종)"}),
         S.jsx("button",{type:"button",className:`psu-filter-pill${f==="crps"?" is-active":""}`,onClick:()=>sf("crps"),children:"01. CRPS 전원 모듈 (5종 · 전력순)"}),
         S.jsx("button",{type:"button",className:`psu-filter-pill${f==="backplane"?" is-active":""}`,onClick:()=>sf("backplane"),children:"02. CRPS 백플레인 (2종)"})
       ]}),
-      S.jsx("span",{className:"psu-filter-meta",children:"CRPS 정렬: 낮은 전력(1300W) → 높은 전력(3600W)"})
+      S.jsx("span",{className:"psu-filter-meta",children:"CRPS 정렬: 낮은 전력순 → 높은 전력순"})
     ]})}),
     showCrps&&S.jsx("section",{className:"psu-section",id:"sec-crps",children:S.jsxs("div",{className:"shell",children:[
       S.jsxs("div",{className:"business-section-heading",children:[
-        S.jsxs("div",{children:[S.jsx("p",{className:"eyebrow",children:"01 · CRPS POWER MODULES"}),S.jsx("h2",{children:"CRPS 리던던트 전원 모듈 (1,300W → 3,600W)"})]}),
-        S.jsx("p",{children:"전력 낮은 순(1,300W)부터 최고 출력(3,600W)까지 표준 185×73.5×40mm CRPS 폼팩터로 구성됩니다. 전 모델 PMBus 1.2 기반 BMC 모니터링 및 250,000시간 MTBF를 보장합니다."})
+        S.jsxs("div",{children:[S.jsx("p",{className:"eyebrow",children:"01 · CRPS POWER MODULES"}),S.jsx("h2",{children:"CRPS 리던던트 전원 모듈"})]}),
+        S.jsx("p",{children:"전력 용량 순(낮은 전력 → 고출력)으로 정렬된 표준 185×73.5×40mm CRPS 폼팩터 라인업입니다. 전 모델 PMBus 1.2 기반 BMC 모니터링 및 250,000시간 MTBF를 보장합니다."})
       ]}),
       S.jsx("div",{className:"psu-grid",children:CRPS_ITEMS.map(m=>S.jsx(PsuCardItem,{item:m},m.id))})
     ]})}),
@@ -4455,7 +4455,7 @@ function PsuCatalogPage({t:i}){
         S.jsxs("div",{children:[S.jsx("p",{className:"eyebrow",children:"02 · CRPS POWER BACKPLANES"}),S.jsx("h2",{children:"CRPS 1+1 리던던트 전력 백플레인"})]}),
         S.jsx("p",{children:"표준 CRPS 모듈 2개를 장착해 무중단 1+1 리던던트 전원을 분배하는 풀 모듈러 백플레인 키트입니다. 시스템 요구 전력 및 GPU 보조전원 규격에 따라 2종 중 선택할 수 있습니다."})
       ]}),
-      S.jsxs("div",{className:"psu-notice-banner",children:[S.jsx("strong",{children:"구성 안내:"})," 아래 백플레인 제품은 ",S.jsx("strong",{children:"CRPS 전원 분배 케이지/보드 단품(CRPS 본체 미포함)"}),"이며, 위 CRPS 전원 모듈(1300W~3600W 범위 내 규격 조합)과 함께 구성하여 운용합니다."]}),
+      S.jsxs("div",{className:"psu-notice-banner",children:[S.jsx("strong",{children:"구성 안내:"})," 아래 백플레인 제품은 ",S.jsx("strong",{children:"CRPS 전원 분배 케이지/보드 단품(CRPS 본체 미포함)"}),"이며, 호환 규격의 CRPS 전원 모듈과 함께 구성하여 운용합니다."]}),
       S.jsx("div",{className:"psu-grid",children:BKP_ITEMS.map(m=>S.jsx(PsuCardItem,{item:m},m.id))})
     ]})}),
     S.jsx(PsuComparisonTables,{}),
