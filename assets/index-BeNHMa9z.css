@@ -47,3 +47,6 @@
 .psu-notice-banner{margin-bottom:28px;padding:14px 18px;border:1px solid var(--line);border-left:3px solid var(--accent);background:#fff;border-radius:6px;font-size:.84rem;color:var(--ink);line-height:1.6}
 @media(max-width:960px){.psu-grid{grid-template-columns:1fr}}
 @media(max-width:760px){.cooling-bar-row{grid-template-columns:118px 1fr 56px;gap:8px;font-size:.78rem}.psu-card{grid-template-columns:1fr}.psu-card-media img{height:170px}}
+.psu-detail-sheet-section{background:var(--paper);border-top:1px solid var(--line);padding-block:clamp(60px,7vw,92px)}
+.psu-detail-sheet-frame{max-width:890px;margin-inline:auto;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 12px 30px rgba(17,20,26,.06)}
+.psu-detail-sheet-frame img{display:block;width:100%;height:auto;margin:0;padding:0;border:0}
